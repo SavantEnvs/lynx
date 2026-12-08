@@ -1,0 +1,11 @@
+project: savantenvs/lynx
+target: css-ng-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/css-ng-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/css_ng_parser_fuzzer
+    libfuzzer: true
+    timeout: 5

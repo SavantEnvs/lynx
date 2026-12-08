@@ -1,0 +1,6 @@
+<!DOCTYPE lynx>
+<!-- page -->
+<lynx engine-version="3.2" config='{"enableNewGesture":true}'>
+<style>@media (min-width: 10px) { .a > .b:nth-child(2n+1) { width: calc(100% - 4px); } }</style>
+<script thread="background">console.log("</scrip");</script>
+</lynx>

@@ -1,0 +1,11 @@
+project: savantenvs/lynx
+target: lynxml-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lynxml-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/lynxml_parser_fuzzer
+    libfuzzer: true
+    timeout: 5

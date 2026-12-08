@@ -1,0 +1,1 @@
+<!doctype lynx><lynx engine-version=5.4 feature-flag='enabled'><style>.first { color: red; }</style><script thread=main>initializeApp();</script><script thread=background>globalThis.started = true;</script></lynx>

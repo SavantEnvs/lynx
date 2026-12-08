@@ -1,0 +1,11 @@
+project: savantenvs/lynx
+target: value-path-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/value-path-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/value_path_parser_fuzzer
+    libfuzzer: true
+    timeout: 5

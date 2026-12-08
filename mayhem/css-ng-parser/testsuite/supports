@@ -1,0 +1,1 @@
+(display: flex) and (not (gap: 1px))
